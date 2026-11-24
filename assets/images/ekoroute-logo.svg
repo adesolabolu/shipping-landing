@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 68" width="360" height="68" fill="none">
+  <!-- Orange EkoRoute Cargo Ring & Route Arrow -->
+  <circle cx="34" cy="34" r="24" stroke="#F57539" stroke-width="8" stroke-dasharray="116 35" stroke-linecap="round" transform="rotate(-25 34 34)"/>
+  <path d="M22 34H44M44 34L36 26M44 34L36 42" stroke="#F57539" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Brand Wordmark -->
+  <text x="74" y="38" fill="#FFFFFF" font-family="'Instrument Sans', 'Manrope', 'Lato', sans-serif" font-size="31" font-weight="700" letter-spacing="-0.6">EkoRoute</text>
+  <text x="76" y="56" fill="#F57539" font-family="'Instrument Sans', 'Manrope', 'Lato', sans-serif" font-size="11.5" font-weight="700" letter-spacing="3.6">NIGERIA LOGISTICS</text>
+</svg>

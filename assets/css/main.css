@@ -3444,12 +3444,21 @@ label {
 }
 
 .hero-slider {
-  background-image: url("../images/66503b0fdae7507b27d7314b_transportation-logistics_1__1_.png");
-  background-position: 50%;
-  background-repeat: no-repeat;
-  background-size: cover;
+  background-image: linear-gradient(105deg, rgba(8, 45, 56, 0.92) 35%, rgba(8, 45, 56, 0.72) 100%), url("/src/assets/images/hero_lagos_skyline_bg_1795548022944.jpg");
+  background-position: 0 0, 50%;
+  background-repeat: repeat, no-repeat;
+  background-size: auto, cover;
   height: 100%;
   padding-top: 50px;
+}
+
+.hero-image {
+  border-radius: 28px 28px 0 0;
+  max-height: 580px;
+  object-fit: cover;
+  object-position: top center;
+  -webkit-mask-image: radial-gradient(ellipse 90% 94% at 50% 52%, #000 70%, transparent 100%);
+  mask-image: radial-gradient(ellipse 90% 94% at 50% 52%, #000 70%, transparent 100%);
 }
 
 .image-wrapper-50 {
@@ -3700,7 +3709,8 @@ label {
 }
 
 .bottom-right-image-truck {
-  max-width: 413px;
+  max-width: 340px;
+  mix-blend-mode: multiply;
   position: absolute;
   inset: auto 0% 0% auto;
 }
@@ -3780,7 +3790,7 @@ label {
 }
 
 .service-section {
-  background-image: url("../images/66543030af0a6b10acbbfb8e_Rectangle_4.png");
+  background-image: linear-gradient(105deg, rgba(8, 45, 56, 0.9) 25%, rgba(8, 45, 56, 0.78) 100%), url("/src/assets/images/about_interstate_fleet_1795548023729.jpg");
   background-position: 50%;
   background-repeat: no-repeat;
   background-size: cover;
@@ -3885,7 +3895,10 @@ label {
 .working-process-image {
   border: 8px solid var(--3-secondary--secondary-50);
   border-radius: 50%;
+  width: 156px;
+  height: 156px;
   max-width: 156px;
+  object-fit: cover;
 }
 
 .working-process-card {
@@ -4267,7 +4280,7 @@ label {
 }
 
 .contact-section {
-  background-image: linear-gradient(#082d38b3, #082d38b3), url("../images/66503b0fdae7507b27d7314b_transportation-logistics_1__1_.png");
+  background-image: linear-gradient(110deg, rgba(8, 45, 56, 0.9) 30%, rgba(8, 45, 56, 0.78) 100%), url("/src/assets/images/hero_lagos_skyline_bg_1795548022944.jpg");
   background-position: 0 0, 50%;
   background-repeat: repeat, no-repeat;
   background-size: auto, cover;
@@ -4283,9 +4296,12 @@ label {
 
 .contact-image {
   z-index: 1;
-  max-width: 720px;
+  max-width: 460px;
+  border-radius: 28px 28px 0 0;
+  -webkit-mask-image: radial-gradient(ellipse 88% 92% at 50% 50%, #000 68%, transparent 100%);
+  mask-image: radial-gradient(ellipse 88% 92% at 50% 50%, #000 68%, transparent 100%);
   position: absolute;
-  inset: auto 0 0% auto;
+  inset: auto 2% 0% auto;
 }
 
 .full-width-block {
@@ -4425,6 +4441,7 @@ label {
 
 .absolute-bottom-left {
   max-width: 460px;
+  mix-blend-mode: multiply;
   position: absolute;
   inset: auto auto 0% 0%;
 }
@@ -4510,7 +4527,7 @@ label {
 }
 
 .blog-section {
-  background-image: url("../images/66548b9279a63d69dc166ba1_Rectangle_4__1_.png");
+  background-image: linear-gradient(105deg, rgba(8, 45, 56, 0.92) 25%, rgba(8, 45, 56, 0.8) 100%), url("/src/assets/images/about_apapa_terminal_1795548024820.jpg");
   background-position: 50%;
   background-repeat: no-repeat;
   background-size: cover;
@@ -4558,10 +4575,10 @@ label {
 
 .cta-block {
   border-radius: var(--6-radius--xxl);
-  background-image: url("../images/66548eba1d1febf4f19f4946_Rectangle_4__2_.png");
-  background-position: 50%;
-  background-repeat: no-repeat;
-  background-size: cover;
+  background-image: linear-gradient(90deg, rgba(8, 45, 56, 0.94) 38%, rgba(8, 45, 56, 0.45) 100%), url("/src/assets/images/hero_lagos_skyline_bg_1795548022944.jpg");
+  background-position: 0 0, 50%;
+  background-repeat: repeat, no-repeat;
+  background-size: auto, cover;
   margin-bottom: 140px;
   padding: 120px 100px 120px 120px;
   overflow: clip;
