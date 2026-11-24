@@ -7955,3 +7955,6 @@ label {
 #w-node-_62302c55-69a8-3f6a-2c0b-52314ab4b4d6-82dd9712, #w-node-f3d2bd98-c442-9223-dca0-662629658e79-b75bd7b0, #w-node-f3d2bd98-c442-9223-dca0-662629658e95-b75bd7b0, #w-node-f3d2bd98-c442-9223-dca0-662629658ea3-b75bd7b0, #w-node-_62302c55-69a8-3f6a-2c0b-52314ab4b4d6-521f40bd {
   grid-area: span 1 / span 1 / span 1 / span 1;
 }
+
+/* hide-platform-badges */
+.w-webflow-badge, .w-hidden-badge, .promotion-labels-wrap, .promotion-label-button, .buy-template { display: none !important; visibility: hidden !important; opacity: 0 !important; pointer-events: none !important; }
